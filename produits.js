@@ -541,7 +541,7 @@ const PRODUITS = [
     prix: 4.5,
     description: "Porte-monnaie pour cartes rose.",
     categorie: "Porte-Cartes",
-    vendu: false,
+    vendu: true,
     photos: [
       "images/porte-carte-rose1.webp",
       "images/porte-carte-rose2.webp",

@@ -402,7 +402,7 @@ const PRODUITS = [
     prix: 10.5,
     description: "Petite pochette bleue électrique pour liseuse, maquillage, ou tablette.",
     categorie: "Pochette Liseuse",
-    vendu: false,
+    vendu: true,
     unique: true,
     photos: [
       "images/pochette-liseuse-bleu-electrique1.webp",

@@ -528,7 +528,7 @@ const PRODUITS = [
     prix: 4.5,
     description: "Porte-monnaie pour cartes bleu clair.",
     categorie: "Porte-Cartes",
-    vendu: false,
+    vendu: true,
     photos: [
       "images/porte-carte-bleu-clair1.webp",
       "images/porte-carte-bleu-clair2.webp",

@@ -348,7 +348,7 @@ const PRODUITS = [
     prix: 5.5,
     description: "Petite trousse à maquillage aux couleurs de la Saint-Valentin! <3",
     categorie: "Trousse à Maquillage",
-    vendu: false,
+    vendu: true,
     photos: [
       "images/trousse-maquillage-rose-rouge4.webp",
       "images/trousse-maquillage-rose-rouge2.webp",

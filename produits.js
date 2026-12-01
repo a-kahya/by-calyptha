@@ -222,7 +222,7 @@ const PRODUITS = [
     prix: 2,
     description: "Marque-page en forme d'étoile. Adorable format qui rajoute un peu de douceur à vos lectures <3",
     categorie: "Marque-page",
-    vendu: false,
+    vendu: true,
     photos: [
       "images/marque-page-etoile-blanc.jpg"
     ]
@@ -270,7 +270,7 @@ const PRODUITS = [
     prix: 3,
     description: "Petit sous-verre en forme de fleur avec un noeud en déco, de couleur bleu marine ! <3",
     categorie: "Sous-Verre",
-    vendu: false,
+    vendu: true,
     unique: true,
     photos: [
       "images/sous-verre-fleur-marine.jpg",

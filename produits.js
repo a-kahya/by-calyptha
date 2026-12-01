@@ -672,4 +672,119 @@ const PRODUITS = [
       "images/pochette-livres-vert1.webp"
     ]
   },
+    {
+    id: "trousse-a-maquillage-noire-rose-297",
+    nom: "Trousse à Maquillage Noire/Rose",
+    prix: 5.2,
+    description: "Petite trousse à maquillage rose et noire.",
+    categorie: "Trousse à Maquillage",
+    vendu: false,
+    photos: [
+      "images/trousse-noire-rose1.webp",
+      "images/trousse-noire-rose2.webp",
+      "images/trousse-noire-rose3.webp"
+    ]
+  },
+    {
+    id: "trousse-a-maquillage-rouge-noire-155",
+    nom: "Trousse à Maquillage Rouge/Noire",
+    prix: 5.2,
+    description: "Petite trousse à maquillage rouge et noire.",
+    categorie: "Trousse à Maquillage",
+    vendu: false,
+    photos: [
+      "images/trousse-rouge1.webp",
+      "images/trousse-rouge2.webp",
+      "images/trousse-rouge3.webp"
+    ]
+  },
+    {
+    id: "trousse-a-maquillage-violet-noir-709",
+    nom: "Trousse à Maquillage Violet/Noir",
+    prix: 5.2,
+    description: "Petite trousse à maquillage violette et noire.",
+    categorie: "Trousse à Maquillage",
+    vendu: false,
+    photos: [
+      "images/trousse-violette1.webp",
+      "images/trousse-violette2.webp",
+      "images/trousse-violette3.webp"
+    ]
+  },
+    {
+    id: "trousse-a-maquillage-bleue-805",
+    nom: "Trousse à Maquillage Bleue",
+    prix: 5.2,
+    description: "Petite trousse à maquillage bleue.",
+    categorie: "Trousse à Maquillage",
+    vendu: false,
+    photos: [
+      "images/trousse-bleue1.webp",
+      "images/trousse-bleue2.webp",
+      "images/trousse-bleue3.webp"
+    ]
+  },
+    {
+    id: "trousse-a-maquillage-bordeaux-184",
+    nom: "Trousse à Maquillage Bordeaux",
+    prix: 5.2,
+    description: "Petite trousse à maquillage bordeaux.",
+    categorie: "Trousse à Maquillage",
+    vendu: false,
+    photos: [
+      "images/trousse-bordeaux1.webp",
+      "images/trousse-bordeaux2.webp",
+      "images/trousse-bordeaux3.webp"
+    ]
+  },
+    {
+    id: "trousse-a-maquillage-brune-469",
+    nom: "Trousse à Maquillage Brune",
+    prix: 5.2,
+    description: "Petite trousse à maquillage brune.",
+    categorie: "Trousse à Maquillage",
+    vendu: false,
+    photos: [
+      "images/trousse-brune1.webp",
+      "images/trousse-brune2.webp",
+      "images/trousse-brune3.webp"
+    ]
+  },
+    {
+    id: "trousse-a-maquillage-lilas-719",
+    nom: "Trousse à Maquillage Lilas",
+    prix: 5.2,
+    description: "Petite trousse à maquillage lilas.",
+    categorie: "Trousse à Maquillage",
+    vendu: false,
+    photos: [
+      "images/trousse-lilas1.webp",
+      "images/trousse-lilas2.webp",
+      "images/trousse-lilas3.webp"
+    ]
+  },
+    {
+    id: "pochette-livres-de-poche-ou-manga-vert-noeud-rose-847",
+    nom: "Pochette Livres de Poche ou Manga Vert Noeud Rose",
+    prix: 7.2,
+    description: "Pochette pour livres de poche.",
+    categorie: "Pochette Livre",
+    vendu: false,
+    photos: [
+      "images/pochette-livres-verte-rose1.webp",
+      "images/pochette-livres-verte-rose2.webp"
+    ]
+  },
+    {
+    id: "pochette-livres-de-poche-ou-manga-bleu-blanc-380",
+    nom: "Pochette Livres de Poche ou Manga Bleu/Blanc",
+    prix: 7.2,
+    description: "Pochette pour livres de poche.",
+    categorie: "Pochette Livre",
+    vendu: false,
+    photos: [
+      "images/pochette-livres-blanche-bleue1.webp",
+      "images/pochette-livres-blanche-bleue2.webp"
+    ]
+  },
 ];

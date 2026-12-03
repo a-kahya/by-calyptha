@@ -387,7 +387,7 @@ const PRODUITS = [
     prix: 10.5,
     description: "Pochette pour maquillage, liseuse ou tablette.",
     categorie: "Pochette Liseuse",
-    vendu: false,
+    vendu: true,
     unique: true,
     photos: [
       "images/pochette-liseuse-pastel-jaune1.webp",

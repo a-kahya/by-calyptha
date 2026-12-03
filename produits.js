@@ -717,7 +717,7 @@ const PRODUITS = [
     prix: 5.2,
     description: "Petite trousse à maquillage bleue.",
     categorie: "Trousse à Maquillage",
-    vendu: false,
+    vendu: true,
     photos: [
       "images/trousse-bleue1.webp",
       "images/trousse-bleue2.webp",

@@ -94,7 +94,7 @@ const PRODUITS = [
     prix: 10.5,
     description: "Pochette pour votre liseuse (Kobo, Kindle) avec un petit bouton à carreaux en forme de pomme !",
     categorie: "Pochette Liseuse",
-    vendu: false,
+    vendu: true,
     photos: [
       "images/pochette-liseuse-carreaux1.webp",
       "images/pochette-liseuse-carreaux2.webp",
@@ -256,7 +256,7 @@ const PRODUITS = [
     prix: 10.5,
     description: "Une pochette pour liseuse ou tablette jaune et turquoise, avec un bouton en forme d'étoile adorable <3",
     categorie: "Pochette Liseuse",
-    vendu: false,
+    vendu: true,
     photos: [
       "images/pochette-liseuse-jaune.webp",
       "images/pochette-liseuse-jaune2.webp",
@@ -743,7 +743,7 @@ const PRODUITS = [
     prix: 5.2,
     description: "Petite trousse à maquillage brune.",
     categorie: "Trousse à Maquillage",
-    vendu: false,
+    vendu: true,
     photos: [
       "images/trousse-brune1.webp",
       "images/trousse-brune2.webp",

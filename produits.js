@@ -94,7 +94,7 @@ const PRODUITS = [
     prix: 10.5,
     description: "Pochette pour votre liseuse (Kobo, Kindle) avec un petit bouton à carreaux en forme de pomme !",
     categorie: "Pochette Liseuse",
-    vendu: true,
+    vendu: false,
     photos: [
       "images/pochette-liseuse-carreaux1.webp",
       "images/pochette-liseuse-carreaux2.webp",

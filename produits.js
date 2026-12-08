@@ -233,7 +233,7 @@ const PRODUITS = [
     prix: 10.5,
     description: "Pochette bordeaux et noire pour liseuse, tablette, ou autre (produits de beauté, d'hygiène, etc.) avec un petit noeud en dentelle ainsi qu'un bouton en forme de coeur. Pièce unique faite à la main avec amour <3\n\nDimensions : environ 15cm (longueur) x 18 cm (largeur)",
     categorie: "Pochette Liseuse",
-    vendu: false,
+    vendu: true,
     photos: [
       "images/pochette-bordeaux-liseuse.jpg"
     ]

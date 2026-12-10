@@ -18,11 +18,11 @@
     </a>
     <nav class="header-nav">
       <a href="index.html">Boutique</a>
-      <a href="apropos.html">Mon univers 💕 </a>
+      <a href="apropos.html">Mon univers </a>
       <a href="galerie.html">Galerie</a>
       <a href="faq.html">FAQ</a>
       <a href="panier.html" class="cart-pill">
-        🛍️ Panier <span data-cart-count style="display:none;">0</span>
+         Panier <span data-cart-count style="display:none;">0</span>
       </a>
     </nav>
   </div>
@@ -36,18 +36,19 @@
 <main>
   <h1 class="page-title">Fait main, fait avec amour 🧸</h1>
 
-  <!-- petite intro -->
+  <!-- intro -->
   <section class="intro">
-    <h2>Pochettes, marque-pages, sous-verres et petits accessoires au crochet.</h2>
+    <h2>Pochettes, marque-pages, sous-verres et petits accessoires au crochet</h2>
     <p> Chaque pièce est faite main, avec amour, et unique. <br> (˶˃ ᵕ ˂˶) <br> N'hésitez pas à me contacter si vous avez des questions ! </p>
-    <a class="btn btn-primary" href="#categoryNav">Voir la boutique 🛍️</a>
+    <a class="btn btn-primary" href="#categoryNav">Voir la boutique </a>
     <div class="intro-pills">
-      <span class="intro-pill">🧶 Pièces uniques</span>
-      <span class="intro-pill">📦 Envoi via Mondial Relay</span>
+      <span class="intro-pill">Pièces uniques</span>
+      <span class="intro-pill">Envoi via Mondial Relay</span>
       <span class="intro-pill">💕 Fait main avec amour</span>
     </div>
   </section>
 
+  <h2 class="section-title"> ✨ Mes catégories ✨</h2>
   <nav id="categoryNav" class="category-nav"></nav>
   <div id="grid"></div>
 </main>
@@ -111,7 +112,7 @@
     lienCat.className = "category-link";
     lienCat.textContent = cat;
     categoryNav.appendChild(lienCat);
-    section.innerHTML = `<h2 class="section-title">✨ ${cat}</h2><div class="grid"></div>`;
+    section.innerHTML = `<h2 class="section-title"> ${cat}</h2><div class="grid"></div>`;
     const grid = section.querySelector(".grid");
 
     //on crée une carte produit pour chaque produit

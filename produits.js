@@ -171,7 +171,7 @@ const PRODUITS = [
   {
     id: "pochette-livres-de-poche-ou-manga-bordeaux-mauve-964",
     nom: "Pochette Livres de Poche ou Manga Bordeaux/Mauve",
-    prix: 7.5,
+    prix: 7,
     description: "Pochette pour ranger vos livres de poche ou vos mangas, avec un petit noeud tout coquette pour le refermer <3\n\nThème automnale !",
     categorie: "Pochette Livre",
     vendu: false,
@@ -358,7 +358,7 @@ const PRODUITS = [
     {
     id: "trousse-a-maquillage-rose-117",
     nom: "Trousse à Maquillage Rose",
-    prix: 5.5,
+    prix: 5,
     description: "Petite trousse à maquillage super mignonne !",
     categorie: "Trousse à Maquillage",
     vendu: false,
@@ -371,7 +371,7 @@ const PRODUITS = [
     {
     id: "trousse-a-maquillage-rose-a-bouton-brun-656",
     nom: "Trousse à Maquillage Rose à Bouton Brun",
-    prix: 5.5,
+    prix: 5,
     description: "Petite trousse à maquillage super mignonne !",
     categorie: "Trousse à Maquillage",
     vendu: false,
@@ -463,7 +463,7 @@ const PRODUITS = [
     prix: 5.5,
     description: "Lot de 3 marque-pages super mignons!",
     categorie: "Marque-page",
-    vendu: true,
+    vendu: false,
     photos: [
       "images/lot-marque-page-pastel1.webp",
       "images/lot-marque-page-pastel2.webp",
